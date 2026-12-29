@@ -9,3 +9,8 @@ data/
 *.faiss
 *.pkl
 .DS_Store
+*.json
+*.jsonl
+*.tmp
+nimbus_sample_data/
+*.zip

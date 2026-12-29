@@ -1,0 +1,14 @@
+{'indexed': 9, 'reused': 0, 'removed': 0, 'chunks': 53, 'skipped': [['Edge_Cases/Board_Minutes_Locked.pdf', 'parse error or locked: CalledProcessError'], ['Edge_Cases/Corrupt_Report.pdf', 'parse error or locked: CalledProcessError'], ['Edge_Cases/Empty_Notes.txt', 'empty'], ['Edge_Cases/Office_Photo.png', 'unsupported']]}
+What is our refund policy? ['Refund_Policy.pdf'] 14 days
+What are our company policies on compliance? ['Compliance_Policy.docx'] 30 June
+How many earned leaves does an intern get? ['Leave_Policy.docx'] Intern, Earned: 6
+What is the hotel limit for grade G7 in a Tier 2 city? ['Travel_Expense_Policy.pdf'] G7, Tier 2, Hotel (INR): 6400
+What should I do if I lose my laptop? ['IT_Security_SOP.txt'] 2 hours
+What does SOP-SEC-014 cover? ['IT_Security_SOP.txt'] security incidents
+What is the annual learning budget? ['Employee_Handbook.pdf'] 25,000
+What are the payment terms with Kaveri Logistics? ['Vendor_Agreement_Scanned.pdf'] 45 days
+When are supplier deliveries? ['Supplier_Email.txt'] Tuesday and Friday
+What is the CEO's salary? [] None
+What is our stock option policy? [] None
+{'indexed': 8, 'reused': 6, 'removed': 2, 'chunks': 52, 'skipped': [['Edge_Cases/Board_Minutes_Locked.pdf', 'parse error or locked: CalledProcessError'], ['Edge_Cases/Corrupt_Report.pdf', 'parse error or locked: CalledProcessError'], ['Edge_Cases/Empty_Notes.txt', 'empty'], ['Edge_Cases/Office_Photo.png', 'unsupported']]}
+PASS
