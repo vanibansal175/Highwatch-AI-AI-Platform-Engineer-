@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+credentials.json
+service_account.json
+token.json
+data/
+*.faiss
+*.pkl
+.DS_Store
